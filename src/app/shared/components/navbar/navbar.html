@@ -1,0 +1,35 @@
+
+<nav class="navbar">
+
+    <a><img class="logo" src="loggo.png" alt="Logo"></a>
+
+
+  <button
+    class="menu-button"
+    type="button"
+    (click)="toggleMenu()"
+    aria-label="Open navigation menu"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+<ul class="nav-links" [class.open]="isMenuOpen">
+  <li>
+    <a heref="#home"  (click)="closeMenu()">Home</a>
+  </li>
+
+  
+  <li>
+    <a href="#about"  (click)="closeMenu()">About me</a>
+  </li>
+  
+   <li>
+    <a href="#work" (click)="closeMenu()">Work</a>
+  </li>
+
+   <li>
+    <a href="#contact"  (click)="closeMenu()">Contact</a>
+  </li>
+</ul>
+</nav>

@@ -1,0 +1,97 @@
+.contact-section{
+  height: 100vh;
+  background-image: url("/Contact page.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.contact-card {
+  width: 760px;
+  min-height: 500px;
+  background-color: #282572;
+  border-radius: 25px;
+  display: flex;
+  gap: 70px;
+  padding: 50px 70px ;
+
+}
+.contact-info,
+.contact-form {
+  flex: 1;
+}
+.contact-card h2 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.contact-card p {
+  color: white;
+  line-height: 1.4;
+  font-size: 16px;
+  margin-bottom: 50px;
+  width: 200px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  margin-bottom: 15px;
+}
+.icon-image {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+ border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-image img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap:16px;
+}
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #8484c0;
+  color: white;
+  font-family: inherit;
+
+}
+.contact-form input::placeholder, 
+.contact-form textarea::placeholder{
+  color: #f1f1ff;
+}
+
+.contact-form textarea{
+  height: 150px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 140px;
+  height: 42px;
+
+  border: none;
+  border-radius: 8px;
+
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, #d653d8, #267ad8);
+}
